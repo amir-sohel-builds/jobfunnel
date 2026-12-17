@@ -45,4 +45,4 @@ or press Tailor on a job in the web app. One call per job you choose, cached, us
 
 ## License
 
-MIT. See LICENSE.
+MIT.See LICENSE.
